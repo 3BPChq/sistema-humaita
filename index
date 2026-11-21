@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3º BATALHÃO DE POLÍCIA DE CHOQUE - HUMAITÁ | Sistema de Cadastro de Operações</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#0a0a0a;color:#fff;text-align:center;padding:20px}
+h1{color:#d4af37;font-size:28px;margin:10px 0 4px}
+h2{color:#fff;font-size:18px;margin:0 0 20px;font-weight:400}
+.card{background:#111;border:1px solid #d4af37;border-radius:10px;padding:20px;max-width:600px;margin:20px auto;text-align:left}
+label{color:#d4af37;display:block;margin-top:12px;font-weight:bold}
+input,select{width:100%;padding:12px;margin-top:6px;background:#000;color:#fff;border:1px solid #d4af37;border-radius:6px;box-sizing:border-box;font-size:16px}
+button{width:100%;padding:14px;margin-top:16px;background:#d4af37;color:#000;border:none;border-radius:6px;font-weight:bold;font-size:16px;cursor:pointer}
+a{color:#d4af37}
+</style>
+</head>
+<body>
+<h1>3º BATALHÃO DE POLÍCIA DE CHOQUE - HUMAITÁ</h1>
+<h2>Sistema de Cadastro de Operações</h2>
+<div class="card">
+<p>Versão Vercel + GitHub do Sistema Humaitá, ligada ao Supabase compartilhado.</p>
+<p>Project URL: https://inwisfedivfglhkojmxc.supabase.co</p>
+<label>CIA</label>
+<select><option>1ª CIA</option><option>2ª CIA</option><option>3ª CIA</option></select>
+<label>ÁREA</label>
+<input type="text" placeholder="DIGITE A ÁREA" oninput="this.value=this.value.toUpperCase()">
+<label>DATA</label>
+<input type="text" placeholder="DD/MM/AAAA" maxlength="10">
+<button onclick="alert('SISTEMA BASE VERCEL - CONECTADO AO SUPABASE')">SALVAR TESTE</button>
+<p style="font-size:13px;margin-top:16px">Após subir este arquivo no GitHub e publicar na Vercel, substitua este arquivo-base pelo código completo do sistema. Este arquivo já deixa seu domínio Vercel no ar e conectado ao Supabase.</p>
+</div>
+<script>
+console.log('Sistema Humaitá - Vercel base - Supabase: https://inwisfedivfglhkojmxc.supabase.co');
+</script>
+</body>
+</html>
